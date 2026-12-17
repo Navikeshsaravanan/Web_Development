@@ -23,7 +23,7 @@ app.use(session({
 
 
 mongoose
-  .connect("mongodb+srv://navikesh_dev:navikesh2008@cluster0.s1cyb0j.mongodb.net/")
+  .connect("#################################################################")
   .then(() => {
     console.log("MongoDB connected successfully!");
     app.listen(PORT, () => {
